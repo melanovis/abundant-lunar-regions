@@ -6,4 +6,4 @@ This was a brief attempt to look at the regions of the moon with the highest sim
   <img width="4836" height="2068" alt="Image" src="https://github.com/user-attachments/assets/531415ed-bf97-460c-b29a-23d9fc96ce5f" />
 </p>
 
-No AI was used in this work.
+No LLMs were used in this work.
